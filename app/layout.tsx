@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s | Babür Restaurant",
   },
   description:
-    "Kırklareli Merkez Cumhuriyet Caddesi'nde Edirne usulü tava ciğer, el yapımı Kırklareli köftesi ve kömür ızgara çeşitleri. Her gün 09:00–22:00.",
+    "Kırklareli Merkez Cumhuriyet Caddesi'nde Edirne usulü tava ciğer, el yapımı Kırklareli köftesi ve kömür ızgara çeşitleri. Her gün 09:00–21:00.",
   keywords: [
     "Babür Restaurant",
     "Kırklareli tava ciğer",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Babür Restaurant — Kırklareli",
-    description: "Tava ciğer, el yapımı Kırklareli köftesi ve ızgaralar. Her gün 09:00–22:00.",
+    description: "Tava ciğer, el yapımı Kırklareli köftesi ve ızgaralar. Her gün 09:00–21:00.",
   },
   robots: {
     index: true,
@@ -96,7 +96,7 @@ const jsonLd = {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
       opens: "09:00",
-      closes: "22:00",
+      closes: "21:00",
     },
   ],
   aggregateRating: {

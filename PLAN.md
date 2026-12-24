@@ -5,7 +5,7 @@
 
 ## 0. Bağlam
 - İşletme: Babür Restaurant, Kırklareli. Yöresel: Edirne tava ciğer, Kırklareli köftesi, ızgara.
-- Bilgiler: `lib/site.ts` (adres, tel 0507 945 00 39, saat 09:00–22:00, Instagram, Yemeksepeti, Google 4.9 / 131 yorum).
+- Bilgiler: `lib/site.ts` (adres, tel 0507 945 00 39, saat 09:00–21:00, Instagram, Yemeksepeti, Google 4.9 / 131 yorum).
 - Menü kaynağı: dükkandaki basılı menü → `data/menu.ts` içinde (fiyatlar TL). Mercimek 100 TL (dükkan teyitli).
 - Diller: **TR (varsayılan), EN, BG, EL (Yunanca), RO**.
 - Referans mimari: `../DEV ARŞİV/chemras-web-master` (Next.js 16 + React 19 + TS + Tailwind v4, güvenlik başlıkları, SEO).
