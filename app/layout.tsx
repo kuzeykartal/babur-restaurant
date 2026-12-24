@@ -45,6 +45,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "tr_TR",
     alternateLocale: ["en_GB", "bg_BG", "el_GR", "ro_RO"],
+    images: [{ url: "/hero-bg.jpg", width: 1408, height: 768, alt: "Babür Restaurant — Kırklareli Tava Ciğer ve Izgara" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -65,6 +66,8 @@ const jsonLd = {
   "@type": "Restaurant",
   "@id": `${SITE_URL}/#restaurant`,
   name: SITE.name,
+  logo: `${SITE_URL}/logo.jpg`,
+  image: `${SITE_URL}/hero-bg.jpg`,
   description:
     "Kırklareli Merkez'de Edirne usulü tava ciğer, el yapımı Kırklareli köftesi ve kömür ızgara çeşitleri sunan aile işletmesi.",
   url: SITE_URL,

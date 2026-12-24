@@ -40,7 +40,7 @@ const D = {
 export const MENU: MenuItem[] = [
   // ---------- GRILLS ----------
   {
-    id: "tam-tava-ciger", category: "grills", price: 500, portion: "200 gr", popular: true,
+    id: "tam-tava-ciger", category: "grills", price: 500, portion: "200 gr", popular: true, image: "/menu/tava-ciger.jpg",
     name: { tr: "Tam Tava Ciğeri", en: "Pan-Fried Liver (Full)", bg: "Пържен дроб (цяла порция)", el: "Τηγανιτό συκώτι (ολόκληρη μερίδα)", ro: "Ficat la tigaie (porție întreagă)" },
     description: {
       tr: "Edirne usulü, ince doğranmış kızarmış dana ciğeri. Soğan ve kuru biber kızartması ile.",
@@ -51,7 +51,7 @@ export const MENU: MenuItem[] = [
     },
   },
   {
-    id: "az-tava-ciger", category: "grills", price: 300, portion: "120 gr",
+    id: "az-tava-ciger", category: "grills", price: 300, portion: "120 gr", image: "/menu/tava-ciger.jpg",
     name: { tr: "Az Tava Ciğeri", en: "Pan-Fried Liver (Small)", bg: "Пържен дроб (малка порция)", el: "Τηγανιτό συκώτι (μικρή μερίδα)", ro: "Ficat la tigaie (porție mică)" },
     description: {
       tr: "Edirne usulü tava ciğerin küçük porsiyonu.",
@@ -62,7 +62,7 @@ export const MENU: MenuItem[] = [
     },
   },
   {
-    id: "kofte", category: "grills", price: 420, portion: "240 gr", popular: true,
+    id: "kofte", category: "grills", price: 420, portion: "240 gr", popular: true, image: "/menu/kofte.jpg",
     name: { tr: "Köfte", en: "Grilled Meatballs", bg: "Кюфтета на скара", el: "Κεφτεδάκια σχάρας", ro: "Chiftele la grătar" },
     description: {
       tr: "El yapımı Kırklareli köftesi, kömür ateşinde. " + D.garnish.tr,
@@ -196,7 +196,7 @@ export const MENU: MenuItem[] = [
 
   // ---------- SOUPS ----------
   {
-    id: "mercimek", category: "soups", price: 100,
+    id: "mercimek", category: "soups", price: 100, image: "/menu/mercimek.jpg",
     name: { tr: "Mercimek Çorbası", en: "Red Lentil Soup", bg: "Супа от червена леща", el: "Σούπα κόκκινης φακής", ro: "Supă de linte roșie" },
     description: {
       tr: "Günlük hazırlanan kırmızı mercimek çorbası, limon ve ekmek ile.",
@@ -207,7 +207,7 @@ export const MENU: MenuItem[] = [
     },
   },
   {
-    id: "az-mercimek", category: "soups", price: 70,
+    id: "az-mercimek", category: "soups", price: 70, image: "/menu/mercimek.jpg",
     name: { tr: "Az Mercimek", en: "Red Lentil Soup (Small)", bg: "Супа от леща (малка)", el: "Σούπα φακής (μικρή)", ro: "Supă de linte (mică)" },
     description: {
       tr: "Mercimek çorbasının küçük porsiyonu.",
@@ -253,7 +253,7 @@ export const MENU: MenuItem[] = [
 
   // ---------- DESSERTS ----------
   {
-    id: "hayrabolu", category: "desserts", price: 100, popular: true,
+    id: "hayrabolu", category: "desserts", price: 100, popular: true, image: "/menu/hayrabolu.jpg",
     name: { tr: "Hayrabolu Tatlısı", en: "Hayrabolu Dessert", bg: "Десерт Хайраболу", el: "Γλυκό Χαϊράμπολου", ro: "Desert Hayrabolu" },
     description: {
       tr: "Trakya'nın meşhur peynirli şerbetli tatlısı.",
