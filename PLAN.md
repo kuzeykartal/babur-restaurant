@@ -86,5 +86,6 @@ babür/
 - İleride admin paneli/CMS: `data/menu.ts` aynı tipte veri döndüren bir kaynağa çevrilebilir; UI değişmez.
 
 ## 8. Açık Noktalar (müşteriye teyit)
-- El yazısı fiyatlar: Tam Tava Ciğeri **500** okundu (internette 550). Kutu Kola/Fanta/Sprite/Meyve Suyu/Ice Tea/Şalgam **90** okundu (30 olabilir). Teyit edilmeli → `data/menu.ts`.
+- Tam Tava Ciğeri **500 TL** olarak teyit edildi, para birimi tüm dillerde **TRY (TL)** kalacak.
+- Kutu Kola/Fanta/Sprite/Meyve Suyu/Ice Tea/Şalgam **90** okundu (30 olabilir) — teyit edilmeli → `data/menu.ts`.
 - Logo dosyası yok; şimdilik metin logo. Logo gelince `public/logo.png`.
