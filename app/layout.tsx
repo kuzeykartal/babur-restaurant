@@ -37,6 +37,10 @@ export const metadata: Metadata = {
     "Cumhuriyet Caddesi restoran",
   ],
   alternates: { canonical: "/" },
+  icons: {
+    icon: [{ url: "/logo.jpg", type: "image/jpeg" }],
+    apple: [{ url: "/logo.jpg", type: "image/jpeg" }],
+  },
   openGraph: {
     title: "Babür Restaurant — Kırklareli Tava Ciğer, Köfte ve Izgara",
     description:
